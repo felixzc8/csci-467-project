@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+results/
+report/final/
+data/animate/
+data/main/dataset.npz
+tmp/
